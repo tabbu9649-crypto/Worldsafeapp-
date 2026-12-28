@@ -1,4 +1,3 @@
-cat << 'EOF' > app/src/main/java/com/worldsafe/app/MainActivity.kt
 package com.worldsafe.app
 
 import android.content.ActivityNotFoundException
